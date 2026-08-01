@@ -12,7 +12,7 @@ This repository contains writeups for the following machines:
 - **[Lookup](Lookup.md)** - Linux machine involving username enumeration, elFinder exploitation, and PATH hijacking
 - **[Basic Pentesting](Basic%20Pentesting.md)** - Web app hacking and privilege escalation practice
 - **[Library](Library.md)** - boot2root machine for FIT and bsides guatemala CTF
-- **[Bedrock](Bedrock.md)** - Server trouble in Bedrock
+- **[Beach Bar](Beach%20Bar.md)** - At the Beach Bar, even shell access is complimentary. The jukebox takes requests. Any kind.
 
 ### VulnHub Machines
 - **[RickdiculouslyEasy 1](RickdiculouslyEasy%201.md)** - Rick and Morty themed vulnerable machine with multiple flags (130 points)
@@ -76,6 +76,7 @@ Each writeup follows a structured approach:
 - [Basic Pentesting - TryHackMe](https://tryhackme.com/room/basicpentestingjt)
 - [Library - TryHackMe](https://tryhackme.com/room/bsidesgtlibrary)
 - [Bedrock - TryHackMe](https://tryhackme.com/room/b3dr0ck)
+- [Beach Bar - TryHackMe](https://tryhackme.com/room/hh-beachbar-d849f7f7)
 
 ## ⚠️ Disclaimer
 

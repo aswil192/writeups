@@ -1,10 +1,5 @@
 [THM](https://tryhackme.com/room/ignite)
 
-Finding the IP
-```
-sudo arp-scan -l
-```
-
 Nmap scan:
 ```
 nmap -sV -O -T4 --min-rate=10000 $ip
