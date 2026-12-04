@@ -14,6 +14,7 @@ This repository contains writeups for the following machines:
 - **[Library](Library.md)** - boot2root machine for FIT and bsides guatemala CTF
 - **[Beach Bar](Beach%20Bar.md)** - At the Beach Bar, even shell access is complimentary. The jukebox takes requests. Any kind.
 - **[Do Not Disturb](Do%20Not%20Disturb.md)** - Sign's on the door. Room's active. You have access you were never given, and so does he.
+- **[Vulnversity](Vulnversity.md)** - Learn about active recon, web app attacks and privilege escalation.
 
 ### VulnHub Machines
 - **[RickdiculouslyEasy 1](RickdiculouslyEasy%201.md)** - Rick and Morty themed vulnerable machine with multiple flags (130 points)
